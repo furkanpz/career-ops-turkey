@@ -3,7 +3,7 @@ module github.com/furkanpz/career-ops-turkey/dashboard
 go 1.24.2
 
 require (
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/muesli/termenv v0.16.0
 )
